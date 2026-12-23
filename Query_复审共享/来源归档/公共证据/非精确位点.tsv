@@ -1,7 +1,0 @@
-﻿Target_UniProt	Location	Description	Disposition
-P48740	"{""start"": {""value"": 497, ""modifier"": ""EXACT""}, ""end"": {""value"": 497, ""modifier"": ""EXACT""}, ""sequence"": ""P48740-2""}"	Charge relay system	NO_EXACT_CANONICAL_POSITION
-P48740	"{""start"": {""value"": 553, ""modifier"": ""EXACT""}, ""end"": {""value"": 553, ""modifier"": ""EXACT""}, ""sequence"": ""P48740-2""}"	Charge relay system	NO_EXACT_CANONICAL_POSITION
-P48740	"{""start"": {""value"": 664, ""modifier"": ""EXACT""}, ""end"": {""value"": 664, ""modifier"": ""EXACT""}, ""sequence"": ""P48740-2""}"	Charge relay system	NO_EXACT_CANONICAL_POSITION
-Q8CHN8	"{""start"": {""value"": 502, ""modifier"": ""EXACT""}, ""end"": {""value"": 502, ""modifier"": ""EXACT""}, ""sequence"": ""Q8CHN8-2""}"	Charge relay system	NO_EXACT_CANONICAL_POSITION
-Q8CHN8	"{""start"": {""value"": 558, ""modifier"": ""EXACT""}, ""end"": {""value"": 558, ""modifier"": ""EXACT""}, ""sequence"": ""Q8CHN8-2""}"	Charge relay system	NO_EXACT_CANONICAL_POSITION
-Q8CHN8	"{""start"": {""value"": 669, ""modifier"": ""EXACT""}, ""end"": {""value"": 669, ""modifier"": ""EXACT""}, ""sequence"": ""Q8CHN8-2""}"	Charge relay system	NO_EXACT_CANONICAL_POSITION
