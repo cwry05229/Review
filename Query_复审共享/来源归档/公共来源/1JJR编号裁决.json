@@ -1,0 +1,19 @@
+{
+  "Query_ID": "V5-P12956-1JJR",
+  "Selected_Observed_Label_Sequence_Interval": [
+    98,
+    151
+  ],
+  "Mapped_UniProt_Interval": [
+    556,
+    609
+  ],
+  "PDB": "1JJR",
+  "Accession": "P12956",
+  "Observed_Residues": 54,
+  "Exact_Unique_Sequence_Matches": 1,
+  "UniProt_FASTA_SHA256": "6e6641a36c0080072f591fa761fce4c6db453e62f2dfd91d2066696133648c31",
+  "Reason": "Observed polymer sequence equals a unique 54-residue UniProt substring and agrees with the mmCIF alignment. SIFTS maps a different, unobserved copy in the deposited construct.",
+  "Publication": "https://doi.org/10.1074/jbc.M105238200",
+  "Coordinates": "https://www.rcsb.org/structure/1JJR"
+}

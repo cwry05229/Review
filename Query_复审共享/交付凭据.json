@@ -1,0 +1,44 @@
+{
+  "version": "v1",
+  "created": "2026-12-13",
+  "sha256": "594b2262060ddff377bad64d15563aa01c909e05b76a37243ad5b2020a2f6288",
+  "archive": "v1.zip",
+  "bytes": 8615675698,
+  "manifest_entries": 202,
+  "archive_members": 203,
+  "manifest_sha256": "43a5ee832ae417ef4bc16eda8c4b090c52b74c1d7f68f567b4c30344ee24e47e",
+  "zip_crc_and_member_hashes": "PASS",
+  "source_manifest": "PASS",
+  "v1_validation": {
+    "version": "v1",
+    "date": "2026-12-13",
+    "v1": {
+      "site_rows": 38034,
+      "all_atom_rows": 301389,
+      "checked_screen_files": 27296,
+      "checked_screen_atoms": 68177940,
+      "standard_atoms": 67962215,
+      "compared_default_site_atoms": 246011,
+      "default": 11821,
+      "default_sites": 28277,
+      "default_pairs": 42474,
+      "side_distances": 40699,
+      "strict": 7482,
+      "former_pairs_removed": 95,
+      "ok": true
+    },
+    "workbook": {
+      "matched_cells_including_headers": 2234780,
+      "summary_formulas": 25,
+      "tabs": 5
+    },
+    "frozen": {
+      "base_manifest_sha256": "af7412b9c71063b74a5ac53547183d8e533a2b9cea6587fbf30914f317d01139",
+      "source_records": 27567,
+      "files_verified": 150,
+      "earlier_review": "01aa7e8f20ded9549eb301587b2f62b2335a0798b002464e77008d71d82a73b6",
+      "source_zip": "03ad921ac84dea1bba0f80913515f80034db0d108b811ef48927ce87546c44f2"
+    },
+    "scope": "冻结底稿与上一轮逐原子重算的哈希一致。本次重验分流 PDB、默认位点原子、距离、用途及 Excel。未运行 Foldseek。"
+  }
+}

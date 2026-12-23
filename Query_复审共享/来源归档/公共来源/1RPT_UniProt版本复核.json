@@ -1,0 +1,18 @@
+{
+  "accession": "P20646",
+  "sequence_version": 2,
+  "position": 288,
+  "residue": "H",
+  "entry_version": 160,
+  "last_sequence_update": "2021-02-10",
+  "source": "https://rest.uniprot.org/uniprotkb/P20646.json",
+  "uniprot_release": "2026_04",
+  "response_sha256": "fe389b68eb8c4999b73290ddd8caf8a907a9c872f4bac8cff98e6737299eca9b",
+  "PDB": "1RPT",
+  "PDB_revision_date": "2026-08-12",
+  "MCSA_snapshot_sha256": "92dc99acf0d1967d6a446be3916fab602c904de7d44855925f5fc1c8781aca06",
+  "archived_response_sha256": "fe389b68eb8c4999b73290ddd8caf8a907a9c872f4bac8cff98e6737299eca9b",
+  "archived_UniProt_release": "2026_04",
+  "archived_sequence_version": 2,
+  "archived_entry_version": 160
+}
